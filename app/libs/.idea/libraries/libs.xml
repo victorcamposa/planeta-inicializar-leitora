@@ -1,0 +1,16 @@
+<component name="libraryTable">
+  <library name="libs">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/vlib-2.4.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/vlibinterface-1.4.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CipursePluginImplementations.jar!/" />
+      <root url="jar://$PROJECT_DIR$/mlib-3.6.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/vlibinterface-1.4.8.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CipurseCoreLibrary.jar!/" />
+      <root url="jar://$PROJECT_DIR$/cbd_1_0_4_0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/cipurseLib.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
